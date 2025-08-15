@@ -1,0 +1,33 @@
+version: '3.8'
+
+services:
+  backend:
+    build: 
+      context: ./backend
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./backend:/app
+      - ./backend/database:/app/database
+    environment:
+      - FLASK_APP=app.py
+      - FLASK_ENV=development
+    networks:
+      - fietsapp-network
+
+  native:
+    build: 
+      context: ./native/fietsapp
+    ports:
+      - "8081:8081"
+    volumes:
+      - ./native/fietsapp:/app
+      - /app/node_modules
+    environment:
+      - EXPO_DEVTOOLS_LISTEN_ADDRESS=0.0.0.0
+    networks:
+      - fietsapp-network
+
+networks:
+  fietsapp-network:
+    driver: bridge 

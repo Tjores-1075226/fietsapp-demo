@@ -1,0 +1,10 @@
+Flask
+Flask-RESTful
+Flask-SQLAlchemy
+SQLAlchemy
+Werkzeug
+marshmallow
+requests
+flask-cors
+flask-jwt-extended
+python-dotenv 

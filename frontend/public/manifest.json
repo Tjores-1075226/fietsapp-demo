@@ -1,0 +1,16 @@
+{
+  "short_name": "Fietsweer",
+  "name": "Fietsweer App - Slim weeradvies voor fietsers",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#4f46e5",
+  "background_color": "#ffffff",
+  "description": "Een intelligente web-applicatie die fietsers helpt te bepalen of het weer geschikt is om te fietsen."
+}
